@@ -30,8 +30,8 @@ for file in $(printf '%s\n' "$changed" | grep '\.txt$'); do
   fi
 done
 if printf '%s\n' "$changed" | grep -qx greeting.txt \
-  && [ "$(sed -n 2p greeting.txt)" != "$(sed -n '$p' greeting.txt)" ]; then
-  echo "style: greeting.txt: the last line must repeat line 2"
+  && ! sed -n 1p greeting.txt | grep -q ':$'; then
+  echo "style: greeting.txt: line 1 must end with a colon"
   status=1
 fi
 [ "$status" = 0 ] && echo "style: no findings"

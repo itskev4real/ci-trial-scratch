@@ -2,7 +2,7 @@ Farewell
 Good night, and safe travels.
 This file holds a farewell.
 Its second line is the farewell itself.
-Every line is plain text.
+Every line is plain text, said a person.
 The other lines stay as they are.
 They keep the second line apart from the end.
 This is the last line.

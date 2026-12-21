@@ -1,5 +1,5 @@
-Greeting
-Hello.
+Greeting:
+Good morning, and welcome.
 This file holds a greeting.
 Its second line is the greeting itself.
 Every line is plain text.

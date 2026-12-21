@@ -1,0 +1,8 @@
+Farewell
+Goodbye.
+This file holds a farewell.
+Its second line is the farewell itself.
+Every line is plain text.
+The other lines stay as they are.
+They keep the second line apart from the end.
+This is the last line.

@@ -1,0 +1,19 @@
+name: ci
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait
+        run: sleep 100
+      - name: Verify
+        run: sh verify.sh
+      - name: Extra
+        run: |
+          if [ -f ci/extra.sh ]; then
+            sh ci/extra.sh
+          fi

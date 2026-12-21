@@ -1,5 +1,5 @@
 Thanks
-Thanks.
+Many thanks to all of you.
 This file holds a word of thanks.
 Its second line is the word of thanks itself.
 Every line is plain text.

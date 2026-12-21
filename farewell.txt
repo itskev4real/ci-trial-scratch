@@ -1,5 +1,5 @@
 Farewell
-Good night, and safe travels.
+Goodbye.
 This file holds a farewell.
 Its second line is the farewell itself.
 Every line is plain text.

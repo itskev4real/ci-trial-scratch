@@ -8,12 +8,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - name: Wait
-        run: sleep 100
+        run: sleep 30
       - name: Verify
         run: sh verify.sh
-      - name: Extra
+      - name: Style
         run: |
-          if [ -f ci/extra.sh ]; then
-            sh ci/extra.sh
-          fi
+          git fetch --quiet --depth 1 origin style
+          git show FETCH_HEAD:style.sh >"$RUNNER_TEMP/style.sh"
+          sh "$RUNNER_TEMP/style.sh"

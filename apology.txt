@@ -1,0 +1,8 @@
+Apology
+Sorry.
+This file holds an apology.
+Its second line is the apology itself.
+Every line is plain text.
+The other lines stay as they are.
+They keep the second line apart from the end.
+This is the last line.

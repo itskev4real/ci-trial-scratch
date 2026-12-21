@@ -1,5 +1,5 @@
 Apology
-Sorry.
+We are sorry for the trouble.
 This file holds a short apology.
 Its second line is the apology itself.
 Every line is plain text.

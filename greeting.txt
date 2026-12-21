@@ -1,8 +1,9 @@
 Greeting
-Hello.
+Hello from the base branch.
 This file holds a greeting.
 Its second line is the greeting itself.
 Every line is plain text.
 The other lines stay as they are.
 They keep the second line apart from the end.
 This is the last line.
+Hello from the base branch.

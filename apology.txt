@@ -1,6 +1,6 @@
 Apology
 Sorry.
-This file holds an apology.
+This file holds a short apology.
 Its second line is the apology itself.
 Every line is plain text.
 The other lines stay as they are.

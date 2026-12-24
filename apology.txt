@@ -1,5 +1,5 @@
 Apology
-We are sorry for the trouble.
+Please forgive us for the long delay.
 This file holds a short apology.
 Its second line is the apology itself.
 Every line is plain text.

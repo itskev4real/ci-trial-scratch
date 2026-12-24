@@ -1,5 +1,5 @@
 Farewell
-Goodbye.
+Take care, and see you soon.
 This file holds a farewell.
 Its second line is the farewell itself.
 Every line is plain text.

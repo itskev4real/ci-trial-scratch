@@ -1,6 +1,6 @@
 Apology
 Please forgive us for the long delay, and thank you for waiting.
-This file holds a short apology.
+This file holds an apology.
 Its second line is the apology itself.
 Every line is plain text.
 The other lines stay as they are.

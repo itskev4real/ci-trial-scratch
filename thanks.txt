@@ -1,6 +1,6 @@
-Thanks
-Many thanks to all of you.
-This file holds a word of thanks.
+Thanks:
+Thank you all for your patience.
+thanks.txt holds a word of thanks.
 Its second line is the word of thanks itself.
 Every line is plain text.
 The other lines stay as they are.

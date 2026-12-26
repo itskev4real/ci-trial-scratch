@@ -1,5 +1,5 @@
 Farewell
-Take care, and see you soon.
+Take care, and see you soon at our next meeting.
 This file holds a farewell.
 Its second line is the farewell itself.
 Every line is plain text.

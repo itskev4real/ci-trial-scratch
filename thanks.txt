@@ -1,4 +1,4 @@
-Thanks
+Thanks:
 Thank you all for your patience.
 This file holds a word of thanks.
 Its second line is the word of thanks itself.

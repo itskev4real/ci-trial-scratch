@@ -1,7 +1,7 @@
 Thanks:
 Thank you all for your patience.
 thanks.txt holds a word of thanks.
-Its second line is the word of thanks itself.
+Its second line thanks everyone for their patience.
 Every line is plain text.
 The other lines stay as they are.
 They keep the second line apart from the end.

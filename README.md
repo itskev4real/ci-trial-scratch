@@ -5,3 +5,5 @@ A scratch project: a farewell, a greeting, a word of thanks, an apology, and one
 Nothing here is built or installed. The rules are in `CLAUDE.md`.
 
 The words of each file are on its second line.
+
+A probe line for a merge.

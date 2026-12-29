@@ -7,3 +7,4 @@ Nothing here is built or installed. The rules are in `CLAUDE.md`.
 The words of each file are on its second line.
 
 A probe line for a merge.
+A second line after the merge.

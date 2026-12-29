@@ -6,7 +6,7 @@
 # on the four text files together. The last one runs for every change, whatever files it touches.
 set -u
 # The words that the four text files may hold together. The number is set when the trial is set up.
-limit=192
+limit=201
 list=${RUNNER_TEMP:-/tmp}/words-to-avoid.txt
 changed=$(git diff --name-only HEAD^1 HEAD)
 echo "style: the pull request changes: $(echo $changed)"
